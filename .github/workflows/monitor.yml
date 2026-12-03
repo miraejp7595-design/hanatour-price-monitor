@@ -9,7 +9,7 @@ on:
       force_notify:
         description: '메일 사용 설정 시 변동이 없어도 알림 발송'
         type: boolean
-        default: false
+        default: true
 
 permissions: {}
 

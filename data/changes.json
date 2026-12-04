@@ -1,48 +1,32 @@
 {
- "run_at": "2026-12-04 10:12",
+ "run_at": "2026-12-04 17:31",
  "site": "하나투어",
  "first_run": false,
  "has_price_changes": false,
- "has_alert": true,
- "notify": true,
- "notify_reason": "가격/출발일 변동",
+ "has_alert": false,
+ "notify": false,
+ "notify_reason": "발송 안함",
  "counts": {
   "price_changes": 0,
-  "new_dates": 2,
-  "removed_dates": 3,
-  "info_changes": 1
+  "new_dates": 0,
+  "removed_dates": 0,
+  "info_changes": 2
  },
  "price_changes": [],
- "new_dates": [
-  {
-   "depDay": "20270114",
-   "adtAmt": 489900
-  },
-  {
-   "depDay": "20270503",
-   "adtAmt": 669900
-  }
- ],
- "removed_dates": [
-  {
-   "depDay": "20261206",
-   "adtAmt": 419900
-  },
-  {
-   "depDay": "20261207",
-   "adtAmt": 459900
-  },
-  {
-   "depDay": "20261208",
-   "adtAmt": 399900
-  }
- ],
+ "new_dates": [],
+ "removed_dates": [],
  "info_changes": [
   {
-   "depDay": "20270110",
+   "depDay": "20270213",
    "field": "remaSeatCnt",
-   "old": 5,
-   "new": 9
+   "old": 12,
+   "new": 20
+  },
+  {
+   "depDay": "20270213",
+   "field": "depFixYn",
+   "old": "Y",
+   "new": "N"
   }
  ],
  "products": {

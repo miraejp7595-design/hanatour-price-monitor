@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-07 08:41",
+ "run_at": "2026-12-07 17:42",
  "site": "하나투어",
  "first_run": false,
  "has_price_changes": false,
@@ -15,14 +15,14 @@
  "price_changes": [],
  "new_dates": [
   {
-   "depDay": "20270506",
-   "adtAmt": 549900
+   "depDay": "20261217",
+   "adtAmt": 489900
   }
  ],
  "removed_dates": [
   {
-   "depDay": "20261209",
-   "adtAmt": 439900
+   "depDay": "20270107",
+   "adtAmt": 489900
   }
  ],
  "info_changes": [],

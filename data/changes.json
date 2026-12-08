@@ -1,37 +1,388 @@
 {
- "run_at": "2026-12-08 08:54",
+ "run_at": "2026-12-08 17:30",
  "site": "하나투어",
  "first_run": false,
- "has_price_changes": false,
+ "has_price_changes": true,
  "has_alert": true,
  "notify": true,
  "notify_reason": "가격/출발일 변동",
  "counts": {
-  "price_changes": 0,
-  "new_dates": 1,
-  "removed_dates": 1,
-  "info_changes": 0
+  "price_changes": 47,
+  "new_dates": 0,
+  "removed_dates": 0,
+  "info_changes": 5
  },
- "price_changes": [],
- "new_dates": [
+ "price_changes": [
+  {
+   "depDay": "20270322",
+   "old": 479900,
+   "new": 459900,
+   "delta": -20000,
+   "code": "JKP443270322P0D"
+  },
+  {
+   "depDay": "20270323",
+   "old": 479900,
+   "new": 459900,
+   "delta": -20000,
+   "code": "JKP443270323P0D"
+  },
+  {
+   "depDay": "20270324",
+   "old": 479900,
+   "new": 459900,
+   "delta": -20000,
+   "code": "JKP443270324P0D"
+  },
+  {
+   "depDay": "20270325",
+   "old": 499900,
+   "new": 479900,
+   "delta": -20000,
+   "code": "JKP443270325P0D"
+  },
+  {
+   "depDay": "20270326",
+   "old": 549900,
+   "new": 529900,
+   "delta": -20000,
+   "code": "JKP443270326P0D"
+  },
+  {
+   "depDay": "20270327",
+   "old": 499900,
+   "new": 479900,
+   "delta": -20000,
+   "code": "JKP443270327P0D"
+  },
+  {
+   "depDay": "20270328",
+   "old": 479900,
+   "new": 459900,
+   "delta": -20000,
+   "code": "JKP443270328P0D"
+  },
+  {
+   "depDay": "20270329",
+   "old": 479900,
+   "new": 459900,
+   "delta": -20000,
+   "code": "JKP443270329P0D"
+  },
+  {
+   "depDay": "20270330",
+   "old": 479900,
+   "new": 459900,
+   "delta": -20000,
+   "code": "JKP443270330P0D"
+  },
+  {
+   "depDay": "20270331",
+   "old": 479900,
+   "new": 459900,
+   "delta": -20000,
+   "code": "JKP443270331P0D"
+  },
+  {
+   "depDay": "20270401",
+   "old": 549900,
+   "new": 469900,
+   "delta": -80000,
+   "code": "JKP443270401P0D"
+  },
+  {
+   "depDay": "20270402",
+   "old": 599900,
+   "new": 519900,
+   "delta": -80000,
+   "code": "JKP443270402P0D"
+  },
+  {
+   "depDay": "20270403",
+   "old": 549900,
+   "new": 469900,
+   "delta": -80000,
+   "code": "JKP443270403P0D"
+  },
+  {
+   "depDay": "20270404",
+   "old": 529900,
+   "new": 449900,
+   "delta": -80000,
+   "code": "JKP443270404P0D"
+  },
+  {
+   "depDay": "20270405",
+   "old": 529900,
+   "new": 449900,
+   "delta": -80000,
+   "code": "JKP443270405P0D"
+  },
+  {
+   "depDay": "20270406",
+   "old": 529900,
+   "new": 449900,
+   "delta": -80000,
+   "code": "JKP443270406P0D"
+  },
+  {
+   "depDay": "20270407",
+   "old": 529900,
+   "new": 449900,
+   "delta": -80000,
+   "code": "JKP443270407P0D"
+  },
+  {
+   "depDay": "20270408",
+   "old": 549900,
+   "new": 469900,
+   "delta": -80000,
+   "code": "JKP443270408P0D"
+  },
+  {
+   "depDay": "20270409",
+   "old": 599900,
+   "new": 519900,
+   "delta": -80000,
+   "code": "JKP443270409P0D"
+  },
+  {
+   "depDay": "20270410",
+   "old": 549900,
+   "new": 469900,
+   "delta": -80000,
+   "code": "JKP443270410P0D"
+  },
+  {
+   "depDay": "20270411",
+   "old": 529900,
+   "new": 449900,
+   "delta": -80000,
+   "code": "JKP443270411P0D"
+  },
+  {
+   "depDay": "20270412",
+   "old": 529900,
+   "new": 449900,
+   "delta": -80000,
+   "code": "JKP443270412P0D"
+  },
+  {
+   "depDay": "20270413",
+   "old": 529900,
+   "new": 449900,
+   "delta": -80000,
+   "code": "JKP443270413P0D"
+  },
+  {
+   "depDay": "20270414",
+   "old": 529900,
+   "new": 449900,
+   "delta": -80000,
+   "code": "JKP443270414P0D"
+  },
+  {
+   "depDay": "20270415",
+   "old": 549900,
+   "new": 469900,
+   "delta": -80000,
+   "code": "JKP443270415P0D"
+  },
+  {
+   "depDay": "20270416",
+   "old": 599900,
+   "new": 519900,
+   "delta": -80000,
+   "code": "JKP443270416P0D"
+  },
+  {
+   "depDay": "20270417",
+   "old": 549900,
+   "new": 469900,
+   "delta": -80000,
+   "code": "JKP443270417P0D"
+  },
+  {
+   "depDay": "20270418",
+   "old": 529900,
+   "new": 449900,
+   "delta": -80000,
+   "code": "JKP443270418P0D"
+  },
+  {
+   "depDay": "20270419",
+   "old": 529900,
+   "new": 449900,
+   "delta": -80000,
+   "code": "JKP443270419P0D"
+  },
+  {
+   "depDay": "20270420",
+   "old": 529900,
+   "new": 449900,
+   "delta": -80000,
+   "code": "JKP443270420P0D"
+  },
+  {
+   "depDay": "20270421",
+   "old": 529900,
+   "new": 449900,
+   "delta": -80000,
+   "code": "JKP443270421P0D"
+  },
+  {
+   "depDay": "20270422",
+   "old": 549900,
+   "new": 469900,
+   "delta": -80000,
+   "code": "JKP443270422P0D"
+  },
+  {
+   "depDay": "20270423",
+   "old": 599900,
+   "new": 519900,
+   "delta": -80000,
+   "code": "JKP443270423P0D"
+  },
+  {
+   "depDay": "20270424",
+   "old": 549900,
+   "new": 469900,
+   "delta": -80000,
+   "code": "JKP443270424P0D"
+  },
+  {
+   "depDay": "20270425",
+   "old": 529900,
+   "new": 449900,
+   "delta": -80000,
+   "code": "JKP443270425P0D"
+  },
+  {
+   "depDay": "20270426",
+   "old": 529900,
+   "new": 449900,
+   "delta": -80000,
+   "code": "JKP443270426P0D"
+  },
+  {
+   "depDay": "20270427",
+   "old": 529900,
+   "new": 469900,
+   "delta": -60000,
+   "code": "JKP443270427P0D"
+  },
+  {
+   "depDay": "20270428",
+   "old": 529900,
+   "new": 449900,
+   "delta": -80000,
+   "code": "JKP443270428P0D"
+  },
+  {
+   "depDay": "20270429",
+   "old": 549900,
+   "new": 469900,
+   "delta": -80000,
+   "code": "JKP443270429P0D"
+  },
+  {
+   "depDay": "20270430",
+   "old": 599900,
+   "new": 639900,
+   "delta": 40000,
+   "code": "JKP443270430P0D"
+  },
+  {
+   "depDay": "20270501",
+   "old": 669900,
+   "new": 699900,
+   "delta": 30000,
+   "code": "JKP443270501P0D"
+  },
+  {
+   "depDay": "20270502",
+   "old": 669900,
+   "new": 699900,
+   "delta": 30000,
+   "code": "JKP443270502P0D"
+  },
+  {
+   "depDay": "20270503",
+   "old": 669900,
+   "new": 699900,
+   "delta": 30000,
+   "code": "JKP443270503P0D"
+  },
+  {
+   "depDay": "20270504",
+   "old": 669900,
+   "new": 449900,
+   "delta": -220000,
+   "code": "JKP443270504P0D"
+  },
+  {
+   "depDay": "20270505",
+   "old": 669900,
+   "new": 449900,
+   "delta": -220000,
+   "code": "JKP443270505P0D"
+  },
+  {
+   "depDay": "20270506",
+   "old": 549900,
+   "new": 469900,
+   "delta": -80000,
+   "code": "JKP443270506P0D"
+  },
   {
    "depDay": "20270507",
-   "adtAmt": 599900
+   "old": 599900,
+   "new": 519900,
+   "delta": -80000,
+   "code": "JKP443270507P0D"
   }
  ],
- "removed_dates": [
+ "new_dates": [],
+ "removed_dates": [],
+ "info_changes": [
   {
-   "depDay": "20261210",
-   "adtAmt": 449900
+   "depDay": "20261227",
+   "field": "remaSeatCnt",
+   "old": 6,
+   "new": 0
+  },
+  {
+   "depDay": "20270104",
+   "field": "remaSeatCnt",
+   "old": 11,
+   "new": 12
+  },
+  {
+   "depDay": "20270115",
+   "field": "remaSeatCnt",
+   "old": 9,
+   "new": 3
+  },
+  {
+   "depDay": "20270409",
+   "field": "remaSeatCnt",
+   "old": 20,
+   "new": 10
+  },
+  {
+   "depDay": "20270430",
+   "field": "remaSeatCnt",
+   "old": 0,
+   "new": 6
   }
  ],
- "info_changes": [],
  "products": {
   "fukuoka-beppu-yufuin-4d": {
    "label": "부산출발 부관훼리 후쿠오카/벳부/유후인 4일 (8명이상 출발확정, 온천호텔)",
    "dates": 114,
    "min_adt": 399900,
-   "max_adt": 689900
+   "max_adt": 699900
   }
  }
 }
